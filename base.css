@@ -1,0 +1,28 @@
+@font-face{font-family:Eva;src:url(6.ttf)}@font-face{font-family:Hand;src:url(1.ttf)}@font-face{font-family:Manrope;src:url(4.ttf)}
+:root{--blue:#123eb6;--yellow:#ffdf72;--paper:#fff9ea;--ink:#112f96;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+body,button,input,select{font:16px Manrope,Arial,sans-serif}
+body,dialog{color:var(--ink);background:var(--paper)}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button{border:none;background:none;padding:0}
+img{display:block;max-width:100%}
+svg{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.defs{position:absolute;width:0;height:0}
+.wrap{width:88%;max-width:1500px;margin:auto}
+dialog{border:none;padding:40px;border-radius:18px;width:min(500px,94%);max-height:92dvh}
+dialog::backdrop{background:#031643b8;backdrop-filter:blur(7px)}
+dialog h2{font-size:clamp(37px,5vw,54px);margin-bottom:22px}
+dialog p,small{line-height:1.55}
+.close{position:absolute;top:14px;right:14px;width:36px}
+form{display:grid;gap:17px;margin:20px 0}
+.pair{gap:16px}
+label{flex:1;font-size:14px}
+input,select{width:100%;display:block;min-width:0;color:inherit;border:1px solid #1035a355;border-radius:8px;padding:12px;margin-top:6px;background:transparent}
+select{appearance:none;background:linear-gradient(45deg,transparent 50%,currentColor 50%) right 19px center/6px 6px no-repeat,linear-gradient(135deg,currentColor 50%,transparent 50%) right 13px center/6px 6px no-repeat}
+body:has(dialog[open]){overflow:hidden}
+#zoom{padding:0;background:none;width:fit-content;border-radius:0}
+#zoom img{max-height:90dvh}
+#zoom button{position:absolute;background:var(--paper)}
+#zoom .prev,#zoom .next{top:48%;left:10px}
+#zoom .next{left:auto;right:10px}
